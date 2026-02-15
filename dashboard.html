@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Assignment Upload</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5efe6;
+            margin: 0;
+        }
+
+        header {
+            background-color: #a67b5b;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            width: 400px;
+            margin: 60px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            color: #5c4033;
+            text-align: center;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #a67b5b;
+            border: none;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        button:hover {
+            background-color: #8b6b4c;
+        }
+
+        #successMsg {
+            display: none;
+            margin-top: 15px;
+            padding: 12px;
+            background-color: #d4edda;
+            color: #155724;
+            border-radius: 6px;
+            text-align: center;
+            font-weight: bold;
+            height: 2px;
+        }
+        h2{
+            color: beige;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Student Dashboard</h2>
+</header>
+
+<div class="container">
+    <h3>Submit Assignment</h3>
+    <style>
+        h3{
+            color: #5c4033;
+            text-align: center;
+        }
+    </style>
+
+    <form onsubmit="uploadFile(event)">
+        <input type="text" placeholder="Subject Name" required>
+        <input type="file" required>
+        <button type="submit">Upload Assignment</button>
+    </form>
+
+    <div id="successMsg">
+        Your file was successfully uploaded!
+    </div>
+</div>
+
+<script>
+function uploadFile(event) {
+    event.preventDefault();
+    document.getElementById("successMsg").style.display = "block";
+}
+</script>
+
+</body>
+</html>
